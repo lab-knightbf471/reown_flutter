@@ -1,0 +1,8 @@
+appId: com.walletconnect.flutterdapp.internal
+---
+
+# Launch and verify initial state
+- launchApp
+- waitForAnimationToEnd:
+    timeout: 30000
+
